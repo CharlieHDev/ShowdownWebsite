@@ -50,6 +50,10 @@ if (window.location.pathname === "/lads") {
     defaultEvent = "Showdown X Lads";
 }
 
+if (window.location.pathname === "/cgn") {
+    defaultEvent = "Chazzagram Game Night";
+}
+
 if (window.location.pathname === "/testevent") {
     defaultEvent = "Test 15/06/2026";
 }
@@ -62,6 +66,12 @@ document.addEventListener("DOMContentLoaded", function () {
     if (defaultEvent === "Showdown X Lads") {
         selectedPanel.src = "libs/showdownlads.png";
         selectedPanel.alt = "Showdown X Lads";
+        loadLeaderboards(defaultEvent);
+        return;
+    }
+    if (defaultEvent === "Chazzagram Game Night") {
+        selectedPanel.src = "libs/finalshowdownbg.png";
+        selectedPanel.alt = "Chazzagram Game Night";
         loadLeaderboards(defaultEvent);
         return;
     }

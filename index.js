@@ -25,7 +25,7 @@ app.get('/discord', (req, res) => {
 });
 
 app.get('/charity', (req, res) => {
-    res.redirect('https://tilt.fyi/eS3iung7M2');
+    res.redirect('https://mcshowdown.org/home');
 });
 
 app.get('/testing', (req, res) => {
@@ -64,6 +64,10 @@ app.get('/news', (req, res) => {
 });
 
 app.get('/lads', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'eventstats.html'));
+});
+
+app.get('/cgn', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'eventstats.html'));
 });
 
