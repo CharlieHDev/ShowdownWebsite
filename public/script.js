@@ -47,7 +47,11 @@ selected.addEventListener('click', () => {
 });
 
 if (window.location.pathname === "/lads") {
-    defaultEvent = "Showdown X Lads";
+    defaultEvent = "Showdown X Lads 2025";
+}
+
+if (window.location.pathname === "/lads2") {
+    defaultEvent = "Showdown X Lads 2026";
 }
 
 if (window.location.pathname === "/cgn") {
@@ -63,9 +67,15 @@ document.addEventListener("DOMContentLoaded", function () {
     const selectedPanel = document.querySelector(".selected img");
     const selectedName = document.querySelector(".selected p"); // grab the new <p>
 
-    if (defaultEvent === "Showdown X Lads") {
+    if (defaultEvent === "Showdown X Lads 2025") {
         selectedPanel.src = "libs/showdownlads.png";
-        selectedPanel.alt = "Showdown X Lads";
+        selectedPanel.alt = "Showdown X Lads 2025";
+        loadLeaderboards(defaultEvent);
+        return;
+    }
+    if (defaultEvent === "Showdown X Lads 2026") {
+        selectedPanel.src = "libs/lads2026.png";
+        selectedPanel.alt = "Showdown X Lads 2026";
         loadLeaderboards(defaultEvent);
         return;
     }

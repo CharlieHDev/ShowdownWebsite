@@ -67,6 +67,10 @@ app.get('/lads', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'eventstats.html'));
 });
 
+app.get('/lads2', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'eventstats.html'));
+});
+
 app.get('/cgn', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'eventstats.html'));
 });
